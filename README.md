@@ -2,7 +2,7 @@
 This is the group project for Fall '26, IT 4403
 Due 12/6
 
-## Features included
+# Features included as proposed!
 1. Popular movies on initial load.
 2. Movie title search.
 3. Genre filtering.
@@ -14,19 +14,12 @@ Due 12/6
 9. Responsive desktop/mobile design.
 10. Accessibility features.
 
-## Still needed 12/2
-## 1. Initial testing
+# Still needed 12/5
+## 1. Initial testing - DONE
 ## 2. Accessibility testing
 The professor requires a tool such as WAVE.
-## 3. TMDB attribution
-TMDB requires attribution for use of its API/data. This project already includes the required text notice:
-> This product uses the TMDB API but is not endorsed or certified by TMDB.
-download an **approved TMDB logo** from TMDB's official branding/attribution resources
-TMDB: https://www.themoviedb.org/
 
-
-
-## Common Movie Card format so all matches:
+# Common Movie Card format so all matches:
 <article class="movie-card">
 
     <img
