@@ -58,7 +58,7 @@ $(document).ready(function () {
     }
 
     function credentialMessage() {
-        return "TMDB credential missing. Open js/config.js and add your TMDB API Read Access Token or v3 API key.";
+        return "TMDB credential missing. Open config.js and add your TMDB API Read Access Token or v3 API key.";
     }
 
     // =========================================
@@ -119,7 +119,7 @@ $(document).ready(function () {
         let message = fallbackMessage;
 
         if (xhr && xhr.status === 401) {
-            message = "TMDB authentication failed. Check the credential in js/config.js.";
+            message = "TMDB authentication failed. Check the credential in config.js.";
         } else if (xhr && xhr.status === 429) {
             message = "Too many TMDB requests were made. Please try again shortly.";
         } else if (xhr && xhr.status >= 500) {
